@@ -1,6 +1,8 @@
 <h1 align="center"><img src="assets/a04.png" width="40" alt="AUGUstus mascot"> AUGUstus</h1>
 <h3 align="center"><ins>A</ins>utonomous Driving VLA Model with<br><ins>U</ins>nified <ins>G</ins>eneration and <ins>U</ins>nderstanding</h3>
 
+<p align="center">🎉 <strong>News</strong> · AUGUstus has been accepted to <a href="https://openreview.net/forum?id=R0M1g1bwwZ"><strong>ICLR 2027</strong></a>! 🥳</p>
+
 <p align="center">
   Yuqi Ye<sup>1,*</sup> &nbsp; Caigao JIANG<sup>2,‡</sup> &nbsp; Zhuonan Wang<sup>3</sup> &nbsp; Congyuan Pei<sup>2</sup> &nbsp; Chao Qu<sup>3</sup><br>
   Changhao Peng<sup>1</sup> &nbsp; Junhong Lin<sup>1</sup> &nbsp; Qize Yu<sup>1</sup> &nbsp; Zetian Song<sup>1</sup> &nbsp; Guangzhao Fu<sup>2</sup><br>
